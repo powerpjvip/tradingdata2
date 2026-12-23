@@ -1,12 +1,12 @@
 {
-  "timestamp": "22-Dec-2026 23:06 IST",
-  "current_price": 25465.19921875,
+  "timestamp": "23-Dec-2026 16:51 IST",
+  "current_price": 25526.0,
   "bias": "SIDEWAYS",
   "confidence": "LOW",
-  "rsi": 42.660538900025756,
-  "pcr": 0.945,
+  "rsi": 44.604326023764145,
+  "pcr": 0.786,
   "stop_loss": null,
   "risk_reward_ratio": 0,
-  "heatmap_advance": 14,
-  "heatmap_decline": 36
+  "heatmap_advance": 27,
+  "heatmap_decline": 22
 }
